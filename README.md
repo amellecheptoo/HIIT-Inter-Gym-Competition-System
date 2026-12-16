@@ -1,6 +1,5 @@
 # HIIT-Inter-Gym-Competition-System
-HIIT Inter-Gym Competition Management System – Database Project# HIIT Inter-Gym Competition Management System
-
+HIIT Inter-Gym Competition Management System – Database Project
 ## Project Overview
 The HIIT Inter-Gym Competition Management System is a database project designed to manage fitness competitions between different gyms. It helps organisers manage gyms, athletes, coaches, events, teams, workouts, judges, registrations, scores and notifications.
 
